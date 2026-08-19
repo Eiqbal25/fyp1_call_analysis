@@ -1,0 +1,10 @@
+# Dashboard-only requirements for Streamlit Community Cloud deployment.
+# Deliberately excludes the heavy audio/ML stack (torch, whisper, pyannote.audio,
+# resemblyzer, librosa) — those are only used by the optional "process new call"
+# upload feature in app.py, which is lazily imported on demand and not required
+# to view existing QA results.
+streamlit>=1.40.0
+plotly>=5.15.0
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
